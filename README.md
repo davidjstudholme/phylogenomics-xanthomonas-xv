@@ -51,3 +51,12 @@ cp phylogenomics-Xanthomonas-1/phame.ctl .
 
 
 ```
+
+## Status and related resources
+
+This repository currently preserves historical command notes only. The referenced accession list, renaming script and configuration are not present in this repository; it is not a self-contained reproducible workflow. The recorded NCBI Datasets download command also refers to an older CLI distribution.
+
+- [Earlier Xanthomonas phylogenomics study](https://github.com/davidjstudholme/phylogenomics-xanthomonas-1): related PhaME configuration and methods.
+- [X. vasicola pv. musacearum assembly project](https://github.com/davidjstudholme/xvm-genome-assembly): complementary genome assembly resource.
+
+Do not assume the datasets or configuration are interchangeable.
